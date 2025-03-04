@@ -1,0 +1,3 @@
+The Cisco VPN is the VPN that UGA requires to access on-campus network resources from off-campus. Setting this VPN up and turning it on will allow you to remote into on-campus machines and provide more extensive access to university and library websites that may restrict activity to users on-campus.
+
+The instructions for installing and using the VPN can be found in this [guide published by EITS](https://eits.uga.edu/access_and_security/infosec/tools/vpn/). You will have to activate the VPN and login (with two-step authentication) before accessing the restricted sites or devices.
