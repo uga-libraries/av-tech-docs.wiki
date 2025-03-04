@@ -1,6 +1,6 @@
 # Navigation
 
-## Home
+## [Home](home)
 
 ## Tasks
 ### [Digitization](digitization)
