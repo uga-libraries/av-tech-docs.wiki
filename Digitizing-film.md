@@ -1,4 +1,4 @@
-Every film needs to be inspected **prior** to being scanned (but this may not need to be done by you). Once inspection has been completed, proceed with the steps below.
+Every film needs to be [inspected](Inspection) **prior** to being scanned (but this may not need to be done by you). Once inspection has been completed, proceed with the steps below.
 
 1. Power on the computer, speakers, overhead monitor, and scanner itself. The scanner power switch is on the rear face of the scanner, on the right side, at approximately waist-level. It is a rocker switch.
 
