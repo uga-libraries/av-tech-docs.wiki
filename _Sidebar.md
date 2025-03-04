@@ -1,16 +1,16 @@
-# AV Tech Wiki
+# Navigation
 
 ## Home
 
 ## Tasks
 ### [Digitization](digitization)
-#### [Digitizing film](Digitizing-film)
+* #### [Digitizing film](Digitizing-film)
 ### [Inspection](Inspection)
 
 ## Issues
 ### Film
-#### [Warped Film](warped-film)
+* #### [Warped Film](warped-film)
 
 ## Tools
 ### Airtable
-#### [Media Orders Airtable](media-orders-airtable)
+* #### [Media Orders Airtable](media-orders-airtable)
