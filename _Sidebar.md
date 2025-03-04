@@ -6,6 +6,7 @@
 ### [Digitization](digitization)
 * #### [Digitizing film](Digitizing-film)
 ### [Inspection](Inspection)
+### [Retrieving](Retrieving)
 
 ## Issues
 ### Film
