@@ -1,5 +1,3 @@
-# Navigation
-
 ## [Home](home)
 
 ## Tasks
