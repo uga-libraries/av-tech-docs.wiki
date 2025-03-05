@@ -13,7 +13,6 @@
 
 ## Tools
 ### Airtable
-* #### [Media Orders](media-orders-airtable)
-* #### [Equipment Inventory](equipment-inventory-airtable)
+* #### [Media Orders](media-orders-airtable), #### [Equipment Inventory](equipment-inventory-airtable)
 ### Remote Access
 * #### [Cisco VPN](Cisco-VPN)
