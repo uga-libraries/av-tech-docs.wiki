@@ -5,7 +5,8 @@
 ### [Digitization](digitization)
 * #### [Digitizing audio](Digitizing-audio), [Digitizing film](Digitizing-film), [Digitizing video](Digitizing-video)
 ### [Inspection](Inspection)
-### [Retrieval](Retrieval)
+### [Pulling](Pulling)
+### [Retrieving](Retrieving)
 
 ## Issues
 ### Film
