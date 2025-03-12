@@ -1,7 +1,7 @@
 # Navigation
 ## [Home](home)
 
-## Tasks
+## 🙃📌 Tasks
 ### [Digitization](digitization)
 *  [Digitizing audio](Digitizing-audio)
 *  [Digitizing film](Digitizing-film)
