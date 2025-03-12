@@ -4,4 +4,8 @@
    * DPHub
    * ARCHive
 * Digitizing Audio
+   * ~~Basics~~
    * ~~Cassettes~~
+* Cleaning
+   * Equipment
+     * Cassette deck
