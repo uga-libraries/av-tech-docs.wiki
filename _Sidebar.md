@@ -6,7 +6,7 @@
 *  [Digitizing audio](Digitizing-audio)
 *  [Digitizing film](Digitizing-film)
 *  [Digitizing video](Digitizing-video)
-### [File Manipulation](file-manipulation)
+### File Manipulation
 *  [Proxy Creation](proxy-creation)
 *  [Trimming](trimming)
 ### [Inspection](Inspection)
