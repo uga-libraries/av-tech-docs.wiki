@@ -4,6 +4,7 @@
 ## Tasks
 ### [Digitization](digitization)
 * #### [Digitizing audio](Digitizing-audio), [Digitizing film](Digitizing-film), [Digitizing video](Digitizing-video)
+### [File Manipulation](file-manipulation)
 ### [Inspection](Inspection)
 ### [Pulling](Pulling)
 ### [Retrieving](Retrieving)
