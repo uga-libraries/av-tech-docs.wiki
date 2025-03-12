@@ -3,7 +3,7 @@
 * The following need to be powered on: the Audiolab iMac Pro, the Sparrow MKII (Analog to Digital Converter), the Genelec speakers, and the RME Fireface UFX+. In addition, whatever hardware needed to playback the object will need to be powered on, and often, this will require the rack surge protector to be powered on first. 
 + We currently use Wavelab to capture audio. For a more in-depth discussion of the software, see the Wavelab page. To capture audio, you need only open the software, open a project (does not need to be anything specific), and click the record icon on the toolbar along the bottom. This will open a new recording window. Here you want to make sure of several things:
   - "File to Create" should be set to **Named File**.
-  - "Name" should be the unique ID of the item being digitized. For more information on naming tracks, different sides, etc., see [Naming Conventions](naming-conventions).
+  - "Name" should be the unique ID of the item being digitized. For more information on naming tracks, different sides, etc., see [Naming Conventions](https://github.com/uga-libraries/av-tech-docs/wiki/naming-conventions#audio).
   - Right above "Input," the unnamed dropdown should be set to **Create New Audio File Window**. "Input" should always be the **Main Recording Bus**.
   - Lastly, the "Audio Monitoring" checkbox at the bottom left should always be checked. This is the only way you will hear the audio live.
   - When you're ready to record, you will click the "Record" button in the bottom right. "Split Now" can also be used to switch over to a new file and continue recording (useful after rewinding after changing levels, etc.).
