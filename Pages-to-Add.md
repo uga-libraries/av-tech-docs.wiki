@@ -8,6 +8,8 @@
        * ~~Basics~~
        * ~~Cassettes~~
     * File Manipulation
+       * Proxy Creation
+         * ~~make-mp3-screener.sh~~
        * Trimming
          * ~~Audio~~
     * Cleaning
