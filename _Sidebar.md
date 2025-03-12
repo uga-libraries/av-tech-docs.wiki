@@ -1,7 +1,7 @@
 # Navigation
-## [Home](home)
+## [🏡 Home](home)
 
-## 🙃📌 Tasks
+## 🤹 Tasks
 ### [Digitization](digitization)
 *  [Digitizing audio](Digitizing-audio)
 *  [Digitizing film](Digitizing-film)
@@ -13,21 +13,21 @@
 ### [Pulling](Pulling)
 ### [Retrieving](Retrieving)
 
-## Issues
+## 🙈 Issues
 ### Film
 *  [Warped Film](warped-film)
 
-## Knowledge
+## 🔮 Knowledge
 ### [File Locations](file-locations)
 ### [Naming Conventions](naming-conventions)
 
-## Tools
+## 🔨 Tools
 ### Airtable
 *  [Media Orders](media-orders-airtable)
 *  [Equipment Inventory](equipment-inventory-airtable)
 ### Remote Access
 *  [Cisco VPN](Cisco-VPN)
 
-## Meta
+## 🌀 Meta
 ### [Pages to Add](pages-to-add)
 ### [Editing Pages](editing-pages)
