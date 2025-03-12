@@ -3,7 +3,9 @@
 
 ## Tasks
 ### [Digitization](digitization)
-*  [Digitizing audio](Digitizing-audio), [Digitizing film](Digitizing-film), [Digitizing video](Digitizing-video)
+*  [Digitizing audio](Digitizing-audio)
+*  [Digitizing film](Digitizing-film)
+*  [Digitizing video](Digitizing-video)
 ### [File Manipulation](file-manipulation)
 *  [Proxy Creation](proxy-creation)
 *  [Trimming](trimming)
@@ -21,7 +23,8 @@
 
 ## Tools
 ### Airtable
-*  [Media Orders](media-orders-airtable), [Equipment Inventory](equipment-inventory-airtable)
+*  [Media Orders](media-orders-airtable)
+*  [Equipment Inventory](equipment-inventory-airtable)
 ### Remote Access
 *  [Cisco VPN](Cisco-VPN)
 
