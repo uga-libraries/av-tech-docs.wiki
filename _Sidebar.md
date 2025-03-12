@@ -15,6 +15,7 @@
 * #### [Warped Film](warped-film)
 
 ## Knowledge
+### [File Locations](file-locations)
 ### [Naming Conventions](naming-conventions)
 
 ## Tools
