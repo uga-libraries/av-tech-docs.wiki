@@ -2,7 +2,7 @@
 ## [Home](home)
 
 ## Tasks
-### [Digitization](digitization)
+ [Digitization](digitization)
 *  [Digitizing audio](Digitizing-audio), [Digitizing film](Digitizing-film), [Digitizing video](Digitizing-video)
 ### [File Manipulation](file-manipulation)
 *  [Proxy Creation](proxy-creation)
