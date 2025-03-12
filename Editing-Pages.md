@@ -1,0 +1,1 @@
+Pages can only be edited by current staff of the Brown Media Archives Digitization Unit. Currently, administrators of the wiki are the Digitization Unit Head and the Lead Audiovisual Technician. To submit a suggestion regarding a page edit, a suggestion for a new page or topic, or a friendly comment, please email [the Digitization Unit](mailto:brownmediaarchives@uga.edu).
