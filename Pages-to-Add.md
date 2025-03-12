@@ -7,6 +7,9 @@
     * Digitizing Audio
        * ~~Basics~~
        * ~~Cassettes~~
+    * File Manipulation
+       * Trimming
+         * ~~Audio~~
     * Cleaning
        * Equipment
          * Cassette deck
