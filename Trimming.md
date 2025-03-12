@@ -4,4 +4,4 @@ Audio trimming is done within WaveLab Pro. Once a capture is complete, a new fil
     - If it is stereo, leave it as is.
     - If the file is mono, drag to select all of the single channel you want to keep, then right click and choose **Copy Selection to New Window > Duplicate**. This will create a new, single-channel file that you can work with.
 2. Trim off any silence at the beginning and end. Aim to leave a couple seconds of silence as a buffer. You can trim by selecting the portion you wish to delete, then hitting the `delete` key.
-3. **File > Save As** and save the file based upon our naming conventions (see [Naming Files](naming-files)) in the folder for Completed Transfers (see [File Locations](file-locations)).
+3. **File > Save As** and save the file based upon our [naming conventions](naming-conventions) in the folder for Completed Transfers (see [File Locations](file-locations)).
