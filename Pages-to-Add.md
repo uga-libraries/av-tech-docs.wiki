@@ -16,5 +16,7 @@
 * Knowledge
     * Naming Conventions
        * ~~Audio~~
+    * File Locations
+       * ~~Audio~~
 * Meta
     * ~~Editing Pages~~
