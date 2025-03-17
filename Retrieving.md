@@ -1,5 +1,5 @@
 ## Possible Locations
-Digital files can be in one of three locations (except for in rare circumstances): the [ARCHive](ARCHive), LTO tape, or the Digital Hub. There are many nuances when it comes to determining where an object might be, so we have built out tools to search several at one time. The (ARCHive)[ARCHive] is intended to be higher-level/"colder" storage, so we do our best to access copies there less often. This means that we should search for an item on LTO tape and the Digital Hub first.
+Digital files can be in one of three locations (except for in rare circumstances): the [ARCHive](ARCHive), LTO tape, or the Digital Hub. There are many nuances when it comes to determining where an object might be, so we have built out tools to search several at one time. The [ARCHive](ARCHive) is intended to be higher-level/"colder" storage, so we do our best to access copies there less often. This means that we should search for an item on LTO tape and the Digital Hub first.
 
 ## Searching LTO and Hub
 We currently use the [retrieve-file.sh script](https://github.com/uga-libraries/av-tech-docs/blob/main/retrieve-file.sh) to search for items in the hub and on LTO tape.
@@ -16,7 +16,7 @@ The option you select will either be from a hub share or an LTO tape. If it's fr
 5. Eject the tape from the drive and return it to storage.
 
 ## Searching ARCHive
-If the object was not on the hub or LTO tape, the last place we can search is (ARCHive)[ARCHive]. Follow these steps:
+If the object was not on the hub or LTO tape, the last place we can search is [ARCHive](ARCHive). Follow these steps:
 
 1. Click **AIPs** on the top navigation bar.
 2. Enter the object's unique ID in the **Object identifier value** field and click **Submit**.
