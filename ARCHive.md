@@ -6,5 +6,5 @@ In BMA, we write individual objects to ARCHive as AIPs, or archival information 
 
 ## Searching ARCHive
 
-To search for an item in ARCHive, please see the [Retrieving](retrieving) page.
+To search for an item in ARCHive, please see the [Retrieving](https://github.com/uga-libraries/av-tech-docs/wiki/Retrieving#searching-archive) page.
 
