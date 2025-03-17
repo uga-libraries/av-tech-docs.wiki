@@ -2,9 +2,9 @@
 Digital files can be in one of three locations (except for in rare circumstances): the [ARCHive](ARCHive), LTO tape, or the Digital Hub. There are many nuances when it comes to determining where an object might be, so we have built out tools to search several at one time. The [ARCHive](ARCHive) is intended to be higher-level/"colder" storage, so we do our best to access copies there less often. This means that we should search for an item on LTO tape and the Digital Hub first.
 
 A brief key to what was written where is as follows:
-- **~2010 -- 2017**: All digital files are written to LTO tape (mostly LTO5, and later some LTO7).
+- **2010 -- 2017**: All digital files are written to LTO tape (mostly LTO5, and later some LTO7).
 - **2017 -- 2022**: All mezzanine copies are written to LTO tape, and all preservation copies are written to ARCHive.
-- **2022 -- present: All mezzanine copies are written to hub mezzanine shares, and all preservation copies are written to ARCHive.
+- **2022 -- present**: All mezzanine copies are written to hub mezzanine shares, and all preservation copies are written to ARCHive.
 
 ## Searching LTO and Hub
 We currently use the [retrieve-file.sh script](https://github.com/uga-libraries/av-tech-docs/blob/main/retrieve-file.sh) to search for items in the hub and on LTO tape.
