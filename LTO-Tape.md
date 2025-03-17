@@ -1,1 +1,1 @@
-LTO tape was the primary method of preservation storage of digital files that BMA used from approximately 2014 - 2022 (when we 
+LTO tape was the primary method of preservation storage of all digital files from 2010 (approx.) through 2017, and all mezzanine files from 2017 through 2022. 
