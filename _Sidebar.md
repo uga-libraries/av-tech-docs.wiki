@@ -20,6 +20,7 @@
 ## 🔮 Knowledge
 ### [File Locations](file-locations)
 ### [Naming Conventions](naming-conventions)
+### [Using Scripts](using-scripts)
 
 ## 🔨 Tools
 ### Airtable
