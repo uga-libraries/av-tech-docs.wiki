@@ -26,7 +26,7 @@
 *  [Media Orders](media-orders-airtable)
 *  [Equipment Inventory](equipment-inventory-airtable)
 ### [ARCHive](ARCHive)
-### [LTO Tape](LTO Tape)
+### [LTO Tape](LTO-Tape)
 ### Remote Access
 *  [Cisco VPN](Cisco-VPN)
 
