@@ -8,7 +8,7 @@ A brief key to what was written where is as follows:
 
 ## Searching LTO and Hub
 We currently use the [retrieve-file.sh script](https://github.com/uga-libraries/av-tech-docs/blob/main/retrieve-file.sh) to search for items in the hub and on LTO tape.
-* In this script, you will need to configure the variables of `OUTPUT_DIR` (the directory where you want to deposit retrieved files, `NETWORK_DRIVES` (paths to all of our shares in the hub), and `LTO_LOGS_DIR` (the path to the folder that holds all log files from LTO tapes that we have written).
+* In this script, you will need to configure the variables of `OUTPUT_DIR` (the directory where you want to deposit retrieved files, `NETWORK_DRIVES` (paths to all of our shares in the hub), and `LTO_LOGS_DIR` (the path to the folder that holds all log files from LTO tapes that we have written). The script is not executable, and will need to be called (`bash path/to/script.sh`).
 This script begins by checking whether all network drives and locations are currently connected. If not, it will fail, and you will need to connect to all of the hub shares and the location where the LTO logs are stored. From there, it will ask for the filename of the object you are looking for. It uses a wildcard at the end of the string, so inputting "bma_230" would still pull results of "bma_2304," "bma_230-user," and so on. If it locates any files, it will list those files and their locations for you to choose from.
 
 ### Pulling the File
