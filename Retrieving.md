@@ -1,5 +1,5 @@
 ## Possible Locations
-Digital files can be in one of three locations (except for in rare circumstances): the ARCHive, LTO tape, or the Digital Hub. There are many nuances when it comes to determining where an object might be, so we have built out tools to search several at one time. The ARCHive is intended to be higher-level/"colder" storage, so we do our best to access copies there less often. This means that we should search for an item on LTO tape and the Digital Hub first.
+Digital files can be in one of three locations (except for in rare circumstances): the (ARCHive)[ARCHive], LTO tape, or the Digital Hub. There are many nuances when it comes to determining where an object might be, so we have built out tools to search several at one time. The ARCHive is intended to be higher-level/"colder" storage, so we do our best to access copies there less often. This means that we should search for an item on LTO tape and the Digital Hub first.
 
 ## Searching LTO and Hub
 We currently use the [retrieve-file.sh script](https://github.com/uga-libraries/av-tech-docs/blob/main/retrieve-file.sh) to search for items in the hub and on LTO tape.
