@@ -20,5 +20,6 @@
        * ~~Audio~~
     * File Locations
        * ~~Audio~~
+    * ~~Using Scripts~~
 * Meta
     * ~~Editing Pages~~
