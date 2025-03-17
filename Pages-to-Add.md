@@ -1,9 +1,9 @@
 * Tasks
     * Requesting in Aeon
-    * Retrieving Previously Digitized Content
-       * LTO
+    * ~~Retrieving Previously Digitized Content~~
+       * ~~LTO~~
        * DPHub
-       * ARCHive
+       * ~~ARCHive~~
     * Digitizing Audio
        * ~~Basics~~
        * ~~Cassettes~~
