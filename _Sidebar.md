@@ -12,6 +12,7 @@
 ### [Inspection](Inspection)
 ### [Pulling](Pulling)
 ### [Retrieving](Retrieving)
+*  [Locating Files](locating-files)
 
 ## 🙈 Issues
 ### Film
