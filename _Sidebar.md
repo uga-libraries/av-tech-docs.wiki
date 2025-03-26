@@ -14,7 +14,7 @@
 ### [Retrieving](Retrieving)
 
 ## 💾 Digipres Activities
-### [Digital Object records in CA](digi-obj-ca)
+### [Digital Object records in CA](Digital-Object-Records-in-CA)
 * [MKV from videolab and film scanner](mkv-dig-obj)
 * [Mezzanine MOVs](mov-mezz-dig-obj)
 * [Preservation Master MOVs (less common)](mov-digipres-master-dig-obj)
