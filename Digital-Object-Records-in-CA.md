@@ -8,6 +8,10 @@ UNIQUEID_video-mezz
 
 (We do not currently keep mezzanine level files for audio items.)
 
+## Requirements
+* SaxonHE9
+* Copy of XSL stylesheets saved locally
+
 ## History
 Digital object records for digitized files started being created around 2020. 
 
