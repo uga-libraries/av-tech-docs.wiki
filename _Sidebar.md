@@ -13,6 +13,9 @@
 ### [Pulling](Pulling)
 ### [Retrieving](Retrieving)
 
+## 💾 Digipres Activities
+### [Digital Object records in CA](digi-obj-ca)
+
 ## 🙈 Issues
 ### Film
 *  [Warped Film](warped-film)
