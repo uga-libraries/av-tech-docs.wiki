@@ -10,7 +10,7 @@ UNIQUEID_video-mezz
 
 ## Requirements
 * SaxonHE9
-* Copy of XSL stylesheets saved locally
+* Copy of [CA XSL stylesheets](https://github.com/uga-libraries/av-tech-docs/tree/main/ca-stylesheets) saved locally
 
 ## History
 Digital object records for digitized files started being created around 2020. 
