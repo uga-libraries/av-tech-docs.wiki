@@ -16,7 +16,7 @@
 ## 💾 Digipres Activities
 ### [Digital Object records in CA](Digital-Object-Records-in-CA)
 * [Digipres Master - MKV](Digipres-Master-‐-MKV-from-film-scanner-and-videolab)
-* [Mezzanine MOV](mov-mezz-dig-obj)
+* [Mezzanine MOV](Mezzanine-MOV)
 * [Digipres Master - MOV (less common)](Digipres-Master-‐-MOV-from-BMA-(less-common))
 * [Digipres Master - MXF](mxf-dig-obj)
 
