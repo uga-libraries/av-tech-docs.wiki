@@ -15,10 +15,10 @@
 
 ## 💾 Digipres Activities
 ### [Digital Object records in CA](Digital-Object-Records-in-CA)
-* [MKV from videolab and film scanner](Digipres-Master-‐-MKV-from-film-scanner-and-videolab)
-* [Mezzanine MOVs](mov-mezz-dig-obj)
-* [Preservation Master MOVs (less common)](mov-digipres-master-dig-obj)
-* [MXF from WSB LTO Migration](mxf-dig-obj)
+* [Digipres Master - MKV](Digipres-Master-‐-MKV-from-film-scanner-and-videolab)
+* [Mezzanine MOV](mov-mezz-dig-obj)
+* [Digipres Master - MOV (less common)](mov-digipres-master-dig-obj)
+* [Digipres Master - MXF](mxf-dig-obj)
 
 ## 🙈 Issues
 ### Film
