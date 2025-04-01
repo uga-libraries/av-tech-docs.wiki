@@ -1,5 +1,5 @@
 Scripts
-* make audio better
+* ~~make audio better~~
 
 Wiki
 * Tasks
