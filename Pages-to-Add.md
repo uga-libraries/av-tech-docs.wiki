@@ -16,6 +16,8 @@
        * Equipment
          * Cassette deck
 * Knowledge
+    * Collection Quirks
+       * ~~WSB-TV Newsfilm Collection~~
     * Naming Conventions
        * ~~Audio~~
     * File Locations
