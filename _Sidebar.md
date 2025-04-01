@@ -26,7 +26,7 @@
 *  [Warped Film](warped-film)
 
 ## 🔮 Knowledge
-### [Collection Quirks]
+### Collection Quirks
 *  [WSB-TV Newsfilm Collection](WSB-TV-Newsfilm-Collection)
 ### [File Locations](file-locations)
 ### [Naming Conventions](naming-conventions)
