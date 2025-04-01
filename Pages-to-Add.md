@@ -1,3 +1,7 @@
+Scripts
+* make audio better
+
+Wiki
 * Tasks
     * Requesting in Aeon
     * ~~Retrieving Previously Digitized Content~~
