@@ -7,6 +7,7 @@
 *  [Digitizing film](Digitizing-film)
 *  [Digitizing video](Digitizing-video)
 ### File Manipulation
+*  [Cooking Film](cooking-film)
 *  [Proxy Creation](proxy-creation)
 *  [Trimming](trimming)
 ### [Inspection](Inspection)
