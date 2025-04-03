@@ -38,9 +38,12 @@
 *  [Media Orders](media-orders-airtable)
 *  [Equipment Inventory](equipment-inventory-airtable)
 ### [ARCHive](ARCHive)
+### CLI Tools
+*  [MediaInfo](mediainfo)
 ### [LTO Tape](LTO-Tape)
 ### Remote Access
 *  [Cisco VPN](Cisco-VPN)
+
 
 ## 🌀 Meta
 ### [Pages to Add](pages-to-add)
