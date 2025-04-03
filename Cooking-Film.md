@@ -6,7 +6,7 @@ To do this, we use a tool called [RAWcooked](https://mediaarea.net/RAWcooked/man
 
    * /uniqueID (folder) _We'll refer to this as **Top Directory**_
       * uniqueID.wav (file)
-      * /uniqueID (folder)
+      * /uniqueID-dpx (folder)
          * uniqueID_000000.dpx
          * uniqueID_000001.dpx
          * uniqueID_000002.dpx... (all DPX files)
