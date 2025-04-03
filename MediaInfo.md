@@ -6,3 +6,4 @@ This utility has a number of uses, including:
 * Confirming vendors used appropriate specifications
 * Finding best-quality items in born digital collections
 * Finding when an item was encoded
+* And, of course, seeing any of the specifications that don't normally show up in a file's properties
