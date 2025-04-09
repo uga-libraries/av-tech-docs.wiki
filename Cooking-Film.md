@@ -13,5 +13,5 @@ To do this, we use a tool called [RAWcooked](https://mediaarea.net/RAWcooked/man
 
 3. Run the following command to begin cooking:
 
-`rawcooked /path/to/top/directory -c:a copy -framerate 24 --check --output-name mkv/output/file/location.mkv`
+`rawcooked /path/to/top/directory -c:a copy -framerate 24 --check-padding --output-name mkv/output/file/location.mkv`
    * The frame rate (24 in the example) should be set to the frame rate of the original film. This should be noted while scanning. If you are unsure, 24 is a good place to start. If you leave out the frame rate, it will default to the rate that was encoded into the DPX files, but this might be incorrectly set.
