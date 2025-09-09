@@ -25,6 +25,7 @@
 ## 🙈 Issues
 ### Film
 *  [Warped Film](warped-film)
+*  [Stitching Film](Stitching-Film-Scans-with-Different-Tracks)
 
 ## 🔮 Knowledge
 ### Collection Quirks
