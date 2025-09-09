@@ -31,6 +31,7 @@
 ### Collection Quirks
 *  [WSB-TV Newsfilm Collection](WSB-TV-Newsfilm-Collection)
 ### [File Locations](file-locations)
+### [File Specifications](file-specifications)
 ### [Naming Conventions](naming-conventions)
 ### [Using Scripts](using-scripts)
 
