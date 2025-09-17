@@ -11,6 +11,8 @@
 *  [Proxy Creation](proxy-creation)
 *  [Trimming](trimming)
 ### [Inspection](Inspection)
+*  [Inspecting Film](inspecting-film)
+*  [Inspecting Tapes](inspecting-tapes)
 ### [Pulling](Pulling)
 ### [Retrieving](Retrieving)
 
