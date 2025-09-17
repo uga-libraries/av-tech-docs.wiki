@@ -16,7 +16,7 @@
 ### [Pulling](Pulling)
 ### [Remediation](Remediation)
 *  [Remediating Film](remediating-film)
-*  [Remediating Tapes](remediating-tapes)
+*  [Cleaning Tapes](cleaning-tapes)
 ### [Retrieving](Retrieving)
 
 ## 💾 Digipres Activities
