@@ -14,6 +14,9 @@
 *  [Inspecting Film](inspecting-film)
 *  [Inspecting Tapes](inspecting-tapes)
 ### [Pulling](Pulling)
+### [Remediation](Remediation)
+*  [Remediating Film](remediating-film)
+*  [Remediating Tapes](remediating-tapes)
 ### [Retrieving](Retrieving)
 
 ## 💾 Digipres Activities
