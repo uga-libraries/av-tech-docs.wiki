@@ -20,7 +20,7 @@ So, with those issues in mind, here is a basic order of inspection for any tape:
 1. Examine the tape for any external dirt or grime. 
    * Clean surfaces as needed with a dry cloth.
 2. Inspect the tape for the presence of mold. 
-   * If mold is present, and we can clean in-house, clean the tape following [this guide](remediating-tapes).
+   * If mold is present, and we can clean in-house, clean the tape following [this guide](cleaning-tapes).
 3. Inspect the tape for physical damage.
    * If wrinkles or creases, no repair is necessary, just note the presence. If torn, splicing or repairing might be necessary.
 4. Inspect the tape for stickiness.
