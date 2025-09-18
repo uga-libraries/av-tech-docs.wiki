@@ -19,6 +19,7 @@
 *  [Baking Tapes](baking-tapes)
 *  [Cleaning Film](cleaning-film)
 *  [Cleaning Tapes](cleaning-tapes)
+*  [Cleaning Transcription Discs](cleaning-transcription-discs)
 ### [Retrieving](Retrieving)
 
 ## 💾 Digipres Activities
