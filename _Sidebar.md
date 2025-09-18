@@ -10,7 +10,7 @@
 *  [Cooking Film](cooking-film)
 *  [Proxy Creation](proxy-creation)
 *  [Trimming](trimming)
-### [Inspection](Inspection)
+### Inspection
 *  [Inspecting Film](inspecting-film)
 *  [Inspecting Tapes](inspecting-tapes)
 *  [Inspecting Transcription Discs](inspecting-transcription-discs)
