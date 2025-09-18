@@ -13,6 +13,7 @@
 ### [Inspection](Inspection)
 *  [Inspecting Film](inspecting-film)
 *  [Inspecting Tapes](inspecting-tapes)
+*  [Inspecting Transcription Discs](inspecting-transcription-discs)
 ### [Pulling](Pulling)
 ### [Remediation](Remediation)
 *  [Baking Tapes](baking-tapes)
