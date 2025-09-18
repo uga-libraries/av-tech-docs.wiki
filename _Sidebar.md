@@ -15,6 +15,7 @@
 *  [Inspecting Tapes](inspecting-tapes)
 ### [Pulling](Pulling)
 ### [Remediation](Remediation)
+*  [Baking Tapes](baking-tapes)
 *  [Cleaning Film](cleaning-film)
 *  [Cleaning Tapes](cleaning-tapes)
 ### [Retrieving](Retrieving)
