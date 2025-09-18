@@ -15,7 +15,7 @@
 *  [Inspecting Tapes](inspecting-tapes)
 *  [Inspecting Transcription Discs](inspecting-transcription-discs)
 ### [Pulling](Pulling)
-### [Remediation](Remediation)
+### Remediation
 *  [Baking Tapes](baking-tapes)
 *  [Cleaning Film](cleaning-film)
 *  [Cleaning Tapes](cleaning-tapes)
