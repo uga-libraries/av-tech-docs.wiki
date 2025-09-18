@@ -2,4 +2,4 @@ The Digital Hub (often referred to as "Hub") is a libraries-wide storage server 
 
 To access the Hub, you will use the "Connect to Server" dialog and input the IP address for Hub (which you can get from other digitization unit staff). Hub will then require you to login with your myID credentials.
 
-Currently, our shares include several mezzanine shares (mezzanine_1, mezzanine_2, etc.) and digital_ingest. For orders where an item has already been digitized, we are most often using the mezzanine copy (which will either be in Hub or on LTO tape), and further instructions for retrieving a file from hub can be found [in this page](retrieving).
+Currently, our shares include several mezzanine shares (mezzanine_1, mezzanine_2, etc.) and digital_ingest. For orders where an item has already been digitized, we are most often using the mezzanine copy (which will either be in Hub or on LTO tape), and further instructions for retrieving a file from hub can be found [in this page](Retrieving#searching-lto-and-hub).
