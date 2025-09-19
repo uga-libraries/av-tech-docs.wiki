@@ -14,6 +14,8 @@
 *  [Inspecting Film](inspecting-film)
 *  [Inspecting Tapes](inspecting-tapes)
 *  [Inspecting Transcription Discs](inspecting-transcription-discs)
+### Processing
+*  [Oral History](oral-history-processing)
 ### [Pulling](Pulling)
 ### Remediation
 *  [Baking Tapes](baking-tapes)
