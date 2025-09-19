@@ -1,4 +1,5 @@
 # The Basics
+
 ## Setup
 Currently, the machines which can complete video digitization are the four Macs in the front of the primary lab (the "video lab"). There are a few things you need to make sure of before you digitize the tape (and this is, of course, after [inspection](inspecting-tapes) and any necessary remediation).
 1. Power on all necessary equipment. This includes the surge protector mounted on the back of Rack B (the rack on the right side if you're facing them), the Time Base Correctors, the S-Video Switchers (if digitizing on Rack B), and the playback machine the item requires. 
@@ -10,6 +11,18 @@ Currently, the machines which can complete video digitization are the four Macs 
    * **Select a recording directory**: This directory should always be the `/capture` directory on the drive that is connected to the machine. Drives rotate around so this will occasionally change.
    * **Name of Recording**: Enter the Unique ID of the item in this field.
    * **Name of the person digitizing this tape**: It's fine to just use your initials here.
+4. Hit "Record."
+   * The Terminal window will now prep the vrecord session to begin, but it hasn't started yet. 
+5. Load the tape into the deck, and rewind it completely if it is not already.
+
+## Capture
+When you're ready to capture the tape, you'll hit `ENTER` in the Terminal window and then play the tape in the deck. There are two phases of the capture, a calibration phase, and a continuity phase.
+
+### Calibration Phase
+During the calibration phase, you will let the tape play and watch the levels and audio. There are three key things to watch (other than also making sure that video and audio are coming through):
+1. **Luma and Black**: Luma, also called "Video" sometimes, is the brightness values of the video signal. Black, sometimes called "Set-up" is the base, bottom value (the darkest). A useful comparison is a train and a tunnel. We want the train cars to be as large as possible to fit as much freight as possible, but it also must make it through the tunnel. The train car is the video signal. The Luma and Black adjustments can make the train car bigger to include more of the signal, but if it gets too big, then the car can't fit into the tunnel (which is the maximum resolution of video signal that the video file can have). This results in clipped highs or lows where we're losing definition. Usually calibration is simple if there are bars on the tape, as there will be a bar to correspond to the historic maximum and minimum values, and you can line them up fairly easily. If there are no bars, you want your black value as low as possible without begin clipped by the bottom of the video signal, and you want the luma as high as possible without being clipped. _As an additional complication, even if there are bars you calibrated to, they could have aged differently than the video signal, and you may need to adjust values more to get it within range. If you are running the deck through a Time Base Corrector (see notes below) make these adjustments using the "Luma" and "Black" knobs, but if you're not, some decks also have knobs to control these values.
+2. **Chroma**: Chroma, or saturation, is similar to luminance values but where those values control the amount of light in the signal, chroma controls the amount of color. Like luma, there is a limit to the amount of color a video signal can contain without clipping, but chroma also has an ideal value. If there are bars, you can calibrate the chroma level (also found on the Time Base Corrector, or the deck if not using a TBC) using the hexagonal spirograph that has target points for each color's chroma level.
+
 # Digitizing Betacam, Betacam SP, and Digibeta
 # Digitizing Betacam SX
 # Digitizing Betamax
