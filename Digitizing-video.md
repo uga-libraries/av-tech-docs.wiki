@@ -9,7 +9,7 @@ Currently, the machines which can complete video digitization are the four Macs 
    * **Playback options**: This determines what the monitoring windows will look like. You can change these to suit your preferences. A good place to start is "Audio + Video."
    * **Select a recording directory**: This directory should always be the `/capture` directory on the drive that is connected to the machine. Drives rotate around so this will occasionally change.
    * **Name of Recording**: Enter the Unique ID of the item in this field.
-   * **Name of the person digitizing this tape.**: It's fine to just use your initials here.
+   * **Name of the person digitizing this tape**: It's fine to just use your initials here.
 # Digitizing Betacam, Betacam SP, and Digibeta
 # Digitizing Betacam SX
 # Digitizing Betamax
