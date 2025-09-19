@@ -3,10 +3,10 @@
 
 ## 🤹 Tasks
 ### [Digitization](digitization)
-*  [Capturing Discs](capturing-discs)
 *  [Digitizing audio](Digitizing-audio)
 *  [Digitizing film](Digitizing-film)
 *  [Digitizing video](Digitizing-video)
+*  [Disc Capture](disc-capture)
 ### File Manipulation
 *  [Cooking Film](cooking-film)
 *  [Proxy Creation](proxy-creation)
