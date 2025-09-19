@@ -1,4 +1,4 @@
-# What You’re Working With
+
 CollectiveAccess is the database system we use to manage our collection. At its core, it’s built around describing, tracking, and making searchable every item we have, whether that’s a film reel, a videotape, an audio cassette, or a digital file. While it can look complicated at first, the same basic ideas apply across all formats.
 
 ## Objects
