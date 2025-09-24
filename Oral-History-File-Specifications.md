@@ -4,13 +4,13 @@
 * Constant bit rate
 * _Sample rate as received_, usually 44.1 kHz
 * _Bit depth as received_, usually 16 bits
-* Stereo
+* Stereo channel layout
 ### Access File
 * MPEG Audio Layer 3 (MP3)
 * Constant bit rate, at least 192 kb/s
 * 44.1 kHz sample rate
 * No bit depth setting, MP3 applies this dynamically based on bit rate
-* Mono
+* Mono channel layout
 
 ## Video
 ### Preservation File
@@ -30,4 +30,5 @@
 * AAC audio compression
 * 48 kHz audio sample rate
 * 192 kHz variable audio bitrate
+* Stereo audio channel layout
 
