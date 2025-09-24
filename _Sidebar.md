@@ -42,7 +42,9 @@
 ### Collection Quirks
 *  [WSB-TV Newsfilm Collection](WSB-TV-Newsfilm-Collection)
 ### [File Locations](file-locations)
-### [File Specifications](file-specifications)
+### File Specifications
+*  [Brown Media](Brown-Media-File-Specifications)
+*  [Oral History](Oral-History-File-Specifications)
 ### [Naming Conventions](naming-conventions)
 ### [Using Scripts](using-scripts)
 
