@@ -28,6 +28,7 @@ The Oral History Unit uses the OHMS editor in Aviary to edit transcripts and rel
 >  * Embed Code = _Get this code from CollectiveAccess once the item is live. Open the source of the item's public object page, search for .mp3 or .mp4 (depending on whether it's video or audio), and copy the entire source URL. You can test it by pasting it into a browser and see if it opens just a player with the file._
 >  * Format = "oral history"
 >  * Rights Statement = "Resources may be used under the guidelines described by the U.S. Copyright Office in Section 107, Title 17, United States Code (Fair use). Parties interested in production or commercial use of the resources should contact the Russell Library for a fee schedule."
+
 These are the only fields required. Save the metadata. Now, if you open the Transcript in the editor `Transcript`, then `Edit Transcript`, you can make a quick pass and make these initial changes:
 * Replace the speaker placeholder fields with the actual interviewer and interviewee last names. The first time any speaker is listed, use their full name.
 * Check for any glaring issues with a quick scan through the text.
