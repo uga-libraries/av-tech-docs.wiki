@@ -1,5 +1,5 @@
 ## Incoming File
-To create a transcript for an oral history interview, you will want to start with the access copy of the audio file (see [file specifications here](nolinkyet)), or if the interview is video, create an mp3 file of the audio to use just for this process. This process should only be done once the interview has approval from the interviewee.
+To create a transcript for an oral history interview, you will want to start with the access copy of the audio file (see [file specifications here](oral-history-file-specifications)), or if the interview is video, create an mp3 file of the audio to use just for this process. This process should only be done once the interview has approval from the interviewee.
 
 ## Initial Whisper Transcript
 First, run the file through the UGA Libraries Whisper (currently a Demo stage). Select the options chosen in the example image below:
