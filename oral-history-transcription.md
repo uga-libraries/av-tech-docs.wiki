@@ -3,6 +3,7 @@ To create a transcript for an oral history interview, you will want to start wit
 
 ## Initial Whisper Transcript
 First, run the file through the UGA Libraries Whisper (currently a Demo stage). Select the options chosen in the example image below:
+
 <img width="739" height="1115" alt="whisper-options" src="https://github.com/user-attachments/assets/54da6125-48e4-42dd-a775-e5ae46ddbce3" />
 
 Of special note, "Diarization - Speakers" should be set to empty so that Whisper estimates speaker numbers instead of a guess from us. Whisper will run (probably will take at least several minutes) and generate an array of output files. The only file that you need to download is the .json.
