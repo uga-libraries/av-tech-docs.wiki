@@ -24,6 +24,8 @@
 *  [Cleaning Tapes](cleaning-tapes)
 *  [Cleaning Transcription Discs](cleaning-transcription-discs)
 ### [Retrieving](Retrieving)
+### Transcription
+*  [Oral History](oral-history-transcription)
 
 ## 💾 Digipres Activities
 ### [Digital Object records in CA](Digital-Object-Records-in-CA)
