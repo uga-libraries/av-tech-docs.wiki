@@ -47,7 +47,9 @@
 ### File Specifications
 *  [Brown Media](Brown-Media-File-Specifications)
 *  [Oral History](Oral-History-File-Specifications)
-### [Naming Conventions](naming-conventions)
+### Policies
+*  [Naming Conventions](naming-conventions)
+*  [Peabody Digital Access](peabody-digital-access)
 ### [Using Scripts](using-scripts)
 
 ## 🔨 Tools
