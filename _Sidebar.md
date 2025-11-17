@@ -43,7 +43,9 @@
 ## 🔮 Knowledge
 ### Collection Quirks
 *  [WSB-TV Newsfilm Collection](WSB-TV-Newsfilm-Collection)
-### [File Locations](file-locations)
+### File Locations
+*  [BMA File Locations](bma-file-locations)
+*  [Oral History File Locations](oral-history-file-locations)
 ### File Specifications
 *  [Brown Media](Brown-Media-File-Specifications)
 *  [Oral History](Oral-History-File-Specifications)
