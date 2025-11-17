@@ -8,6 +8,7 @@ All files will be stored within the `russell` share on the Digital Hub. Within t
 This subfolder will contain all files contained on the original SD card or other storage device that were ingested. Folders within this directory should be named as the Russell ID of the oral history.
 #### `2-Drafts/`
 This subfolder will contain all files related to editing the files into access and preservation copies. This includes Premiere or Audition project files, as well as output edit files that have not yet been approved by the donor. Organize folders within by Russell ID.
+* Retain additional edits as files with "_01," "_02" suffixes and so on as changes are made.
 #### `3-Access_Copies/`
 When the edit has been approved, writethe access copy (mp3 and/or mp4, video should have both) to this folder. There is no need to organize within subfolders. All files can reside in the top level.
 #### `4-Transcripts/`
