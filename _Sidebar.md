@@ -17,6 +17,7 @@
 *  [Inspecting Transcription Discs](inspecting-transcription-discs)
 ### Processing
 *  [Oral History](oral-history-processing)
+   * [Editing Interviews](editing-oral-history-interview)
 ### [Pulling](Pulling)
 ### Remediation
 *  [Baking Tapes](baking-tapes)
