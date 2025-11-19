@@ -4,6 +4,8 @@ Digital files, while fairly standardized now, have a complex history in the depa
 ## Terminology
 ### Holmes
 Callie Holmes (digital archivist from 20xx -- present) standardized many processes and formats in our digitization workflow. If we say that we have a **Holmes** transfer of an item, that typically means that a transfer was done after her standardization was applied, typically resulting in a preservation, mezzanine, and access-quality copy of the item (only preservation and mezzanine securely retained) that have followed the same general framework that we continue to use to this day.
+### Samma
+In the early stages of in-house digitization, most items were digitized using Samma machines that were designed as a sort of all-in-one solution to capture and encode a file from a tape. If we have a **Samma** transfer of an item, it's a file created from that process. Unfortunately, most of these files are not intact today, and if you pull one from an LTO, playback and re-encoding is usually not possible. It's unclear whether this was due to issues in the creation itself or file decay over time, but almost all exhibit similar symptoms. 
 
 ## Collection-Specific
 
