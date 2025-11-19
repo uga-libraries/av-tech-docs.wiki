@@ -50,6 +50,8 @@
 ### File Specifications
 *  [Brown Media](Brown-Media-File-Specifications)
 *  [Oral History](Oral-History-File-Specifications)
+### History
+*  [Digital History](digital-history)
 ### Policies
 *  [Naming Conventions](naming-conventions)
 *  [Peabody Digital Access](peabody-digital-access)
