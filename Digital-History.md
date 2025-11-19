@@ -22,4 +22,19 @@ Files for wsb-video collections (including most subseries like ac, rndm, olympic
 
 ## History
 
+20?? -- 20??
+Before the establishment of a digitization unit, all[?] digitization was completed by external vendors, like Crawford Digital. Often, the only versions of those files that exist to this day exist on older generation (such as LTO3) LTO tapes. Migration of those older tapes is difficult and sometimes lower priority, because many times naming conventions have changed, making files difficult to identify, and often the files are substandard compared to what we produce now, or have decayed, no longer allowing playback or re-encoding. 
 
+20?? -- 2017
+In the early years of the digitization unit, standards were lacking and methods often resulted in files like the **Samma** files, that in many cases, can no longer be used. Files from this era were written to LTO tape when preserved, but many have decayed and can no longer can be used. If they can be used, we often run into the same file-naming issues. But, some of these files are named correctly are a usable format, and have not decayed. Of these, many have been migrated into our modern systems, ARCHive and the Digital Hub.
+ * In 2014, we purchased our first film scanner, the MWA Nova. Many (a bit over 1,000) film scans were completed on this scanner. Those scans did not produce a 4K "overscan" quality scan, but most did produce a 2K clean-frame scan that closely matches the quality of mezzanine file that we still produce today and send to licensees in many cases. These scans were written to LTO tapes, but are often in bags, and contain folders of DPX images, a WAV audio file (if sound), and a ProRes MOV file.
+
+2017 -- 2019
+Files created in this era are of a standardized format and have little naming issues. However, as ARCHive did not yet exist, preservation-quality files were written to LTO tape. The earlier LTO7 tapes represent this constituency. 
+
+2019 -- 2022
+Files created in this era are of a standardized format and have little naming issues. In 2019, preservation copies began to be deposited into ARCHive, and mezzanine copies (slightly smaller, slightly lower quality, but still often good enough for productions) were written to LTO, to be more readily accessible.
+ * In 2020, we purchased the Lasergraphics ScanStation, which we still use today. Uniformly, we produce a 4K "overscan" DPX sequence (which is cooked into an FFV1 Matroska with any present audio) and a 2K ProRes 4444 mezzanine file. These scans also have much less stutter, better lighting, and if returning to the Matroska, higher resolution than our Nova scans. For this reason, on occasion we will still need to complete a new scan of an item that has already been scanned if one of these metrics is vital to the recipient.
+
+2022 -- present day
+Files created in this era are of a standardized format and have little naming issues. In 2022, the Digital Hub came online, and we transitioned from writing mezzanine copies to LTO tape to writing them to the Hub. Preservation copies continue to be written to ARCHive. Mezzanine copies that predate Hub, or any copies that are not sufficient enough quality to be written to ARCHive, continue to be migrated to Hub. 
