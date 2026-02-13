@@ -56,6 +56,8 @@
 *  [Naming Conventions](naming-conventions)
 *  [Peabody Digital Access](peabody-digital-access)
 ### [Using Scripts](using-scripts)
+### Researcher How-To Guides
+*  [Media How-To Guides](https://github.com/uga-libraries/av-tech-docs/wiki/Media-How%E2%80%90To-Guides)
 
 ## 🔨 Tools
 ### Airtable
