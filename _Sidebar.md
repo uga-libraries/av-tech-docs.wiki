@@ -27,6 +27,8 @@
 ### [Retrieving](Retrieving)
 ### Transcription
 *  [Oral History](oral-history-transcription)
+### Uploading
+*  [Bulk Uploading to CA](bulk-uploading-to-ca)
 
 ## 💾 Digipres Activities
 ### [Digital Object records in CA](Digital-Object-Records-in-CA)
