@@ -78,8 +78,6 @@ Alternative method:
 
 ## Notes and Limitations
 - If no `.mp3` file appears, try searching for other formats such as `.wav`, `.m4a`, or `.aac`.
-- Some systems stream audio in segments (e.g., `.m3u8` playlists), which may not provide a single downloadable file.
-- Access permissions or authentication may be required to retrieve the file.
 - Custom audio players may obscure the file location; in these cases, the Network tab is often more reliable than searching the page source.
 
 ---
