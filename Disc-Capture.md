@@ -9,7 +9,7 @@ This guide covers the process of extracting data from physical DVDs (including d
 
 ## Phase 1: Bit-Level Recovery (ddrescue)
 
-Unlike standard copying tools, `ddrescue` does not stop when it hits a read error. It maps the disc and recovers as much data as possible, which is essential for preserving aging media.
+Unlike standard copying tools, `ddrescue` does not stop when it hits a read error. It maps the disc and recovers as much data as possible.
 
 ### 1. Identify your Drive
 
