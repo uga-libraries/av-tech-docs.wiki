@@ -19,20 +19,20 @@ Find the identifier for your DVD drive (e.g., `/dev/disk4`):
 diskutil list
 ```
 
-### 2. The Fast Pass
+### 2. Fast Pass
 
 Copy the "easy" data first and create a mapfile to track progress.
 
 ```bash
-ddrescue -n -b 2048 /dev/diskN battlestar.img battlestar.map
+ddrescue -n -b 2048 /dev/diskN /output/path/uniqueID.img /output/path/uniqueID.map
 ```
 
-### 3. The Recovery Pass
+### 3. Recovery Pass
 
-Retry the difficult or damaged sectors identified in the mapfile.
+Retry the difficult or damaged sectors identified in the mapfile. Note: Paths must stay the same here, as ddrescue will reference the files from the fast pass.
 
 ```bash
-ddrescue -d -r3 -b 2048 /dev/diskN battlestar.img battlestar.map
+ddrescue -d -r3 -b 2048 /dev/diskN /output/path/uniqueID.img /output/path/uniqueID.map
 ```
 
 - `-d`: Direct disc access (bypasses kernel cache)
@@ -42,12 +42,12 @@ ddrescue -d -r3 -b 2048 /dev/diskN battlestar.img battlestar.map
 
 ## Phase 2: Mounting & Decryption
 
-DVD images are encrypted with CSS. You must remux the data to "unlock" the video and audio streams.
+DVD images are encrypted with CSS if they are from copy-protected sources. You must remux the data to decrypt the video and audio streams.
 
 ### 1. Mount the Image
 
 ```bash
-hdiutil attach battlestar.img
+hdiutil attach uniqueID.img
 ```
 
 Verify the mount path, usually `/Volumes/[DISC_NAME]`.
@@ -57,7 +57,7 @@ Verify the mount path, usually `/Volumes/[DISC_NAME]`.
 Use the command-line interface to extract all titles into decrypted MKV files.
 
 ```bash
-makemkvcon mkv file:/Volumes/[DISC_NAME]/VIDEO_TS all /Volumes/KingArthur/outbox/
+makemkvcon mkv file:/Volumes/[DISC_NAME]/VIDEO_TS all /output/path/
 ```
 
 This produces files like `title_t00.mkv`, `title_t01.mkv`, etc.
@@ -66,9 +66,9 @@ This produces files like `title_t00.mkv`, `title_t01.mkv`, etc.
 
 ## Phase 3: Archival Transcoding (FFmpeg)
 
-The final step moves the decrypted media into the FFV1 video codec and PCM audio format. This meets international preservation standards for lossless, intra-frame video.
+The final step moves the decrypted media into the FFV1 video codec and PCM audio format. This matches our preservation standards for lossless, intra-frame video.
 
-### The Archival Specification
+### Archival Specification
 
 | Component      | Specification        | FFmpeg Flag                          |
 |----------------|--------------------|--------------------------------------|
@@ -81,7 +81,7 @@ The final step moves the decrypted media into the FFV1 video codec and PCM audio
 
 ---
 
-### The Command (Single File)
+### Command (Single File)
 
 ```bash
 ffmpeg -i title_t00.mkv \
@@ -90,22 +90,22 @@ ffmpeg -i title_t00.mkv \
     -pix_fmt yuv422p10le \
     -c:a pcm_s24le -ar 48000 \
     -sn \
-    "Battlestar_Archival_Master.mkv"
+    "uniqueID.mkv"
 ```
 
 ---
 
-### The Command (Batch Loop)
+### Optional Command (Batch Loop)
 
 To process all extracted titles in a directory:
 
 ```bash
-for f in /Volumes/KingArthur/outbox/title_t*.mkv; do
+for f in /output/path/title_t*.mkv; do
     ffmpeg -i "$f" \
     -map 0:v:0 -map 0:a:0 \
     -c:v ffv1 -level 3 -coder 1 -context 1 -g 1 -slices 24 -slicecrc 1 \
     -pix_fmt yuv422p10le -c:a pcm_s24le -ar 48000 \
-    "/Volumes/KingArthur/outbox/ffmpeg-ddrescue/$(basename "$f" .mkv)_archival.mkv"
+    "/output/path/preservation-files/$(basename "$f" .mkv)_pres.mkv"
 done
 ```
 
@@ -117,8 +117,4 @@ done
 
 - **Aspect Ratio**: If the video appears "squashed" (DVDs use non-square pixels), add `-aspect 4:3` or `-aspect 16:9` before the output filename.
 
-- **Deinterlacing**: For pure archival storage, do not deinterlace. To make the files "viewing-ready," add:
-```bash
--vf yadif=0:-1:0
-```
 
