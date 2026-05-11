@@ -36,7 +36,7 @@
 
 # Film Scan Mezzanine
 
-* **Source film format:** 35mm, 16mm, 8mm, and Super 8mm  
+* **Source film format:** 35mm, 28mm, 16mm, 8mm, and Super 8mm  
 * **Video bit depth:** 10 bit  
 * **Resolution / Frame size:** 2048 x 1556 (no pillar bars)  
 * **Video codec:** ProRes 4444  
