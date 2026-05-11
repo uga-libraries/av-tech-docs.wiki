@@ -35,3 +35,6 @@ There are three options after you log in: Rules, ID Lookups, and URL replacement
 * For CA Collecions: `http://purl.libs.uga.edu/brown/[REPLACEMENT ID]/bmac-coll`<br>
       ex. http://purl.libs.uga.edu/brown/gacenter/bmac-coll
 
+**Not sure if a PURL has been created already?**
+* You can check to see if a PURL lookup has already been created by clicking View ID Lookups. From that page, you can use the search box in the upper right to check on specific item or collection IDs.
+
