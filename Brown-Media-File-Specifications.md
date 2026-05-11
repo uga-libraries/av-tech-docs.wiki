@@ -1,6 +1,6 @@
 # Film Scan Preservation Master
 
-## 35mm and 16mm
+## 35mm, 28mm, and 16mm
 * **Source film format:** 35mm and 16mm  
 * **Video bit depth:** 10 bit  
 * **Resolution:** 4K optical side overscan  
