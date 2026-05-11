@@ -1,7 +1,7 @@
 # Film Scan Preservation Master
 
 ## 35mm, 28mm, and 16mm
-* **Source film format:** 35mm and 16mm  
+* **Source film format:** 35mm, 28mm, and 16mm  
 * **Video bit depth:** 10 bit  
 * **Resolution:** 4K optical side overscan  
 * **Video codec:** FFv1 v. 3 from DPX (via RAWcooked)  
