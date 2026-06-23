@@ -24,7 +24,8 @@ diskutil list
 
 Using the mount location you found in the last step (e.g., `/dev/disk6`):
 
-```diskutil unmountDisk /dev/disk6
+```bash
+diskutil unmountDisk /dev/disk6
 ```
 
 ### 3. Fast Pass
