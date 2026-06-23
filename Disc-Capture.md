@@ -19,7 +19,15 @@ Find the identifier for your DVD drive (e.g., `/dev/disk4`):
 diskutil list
 ```
 
-### 2. Fast Pass
+
+### 2. Unmount the Drive
+
+Using the mount location you found in the last step (e.g., `/dev/disk6`):
+
+```diskutil unmountDisk /dev/disk6
+```
+
+### 3. Fast Pass
 
 Copy the "easy" data first and create a mapfile to track progress.
 
@@ -27,7 +35,7 @@ Copy the "easy" data first and create a mapfile to track progress.
 ddrescue -n -b 2048 /dev/diskN /output/path/uniqueID.img /output/path/uniqueID.map
 ```
 
-### 3. Recovery Pass
+### 4. Recovery Pass
 
 Retry the difficult or damaged sectors identified in the mapfile. Note: Paths must stay the same here, as ddrescue will reference the files from the fast pass.
 
