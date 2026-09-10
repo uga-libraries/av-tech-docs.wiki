@@ -17,7 +17,7 @@
 *  [Inspecting Transcription Discs](inspecting-transcription-discs)
 ### Processing
 *  [Oral History](oral-history-processing)
-   * [Workflow End-to-End](Workflow-End%E2%80%90to%E2%80%90End)
+   * [Workflow End-to-End](End%E2%80%90to%E2%80%90End-Workflow)
    * [Editing Interviews](editing-oral-history-interviews)
       * [Polyphonic WAV Files](polyphonic-wav-files)
       * [Audio Cleanup in Audition](https://github.com/uga-libraries/av-tech-docs/wiki/Audio-Cleanup-in-Audition:-Hard-Limiter,-Amplify,-&-Noise-Reduction)
