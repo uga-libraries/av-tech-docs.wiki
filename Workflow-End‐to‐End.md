@@ -14,7 +14,7 @@ Be sure to eject the external device before disconnecting it or removing the SD 
 
 ## Create Draft
 
-### Creating and Send a Draft
+### Create and Send a Draft
 
 Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the OH GitHub editing guide to normalize audio and trim as needed. 
 
