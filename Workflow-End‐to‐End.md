@@ -16,7 +16,10 @@ Be sure to eject the external device before disconnecting it or removing the SD 
 
 ### Creating a Draft
 
-Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. 
+Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the OH GitHub editing guide to normalize audio and trim as needed. 
+
+#### Destructive Content Edits
+Some information we will need to remove per request or as a measure to protect information. This includes full birthdates, FERPA content, etc. These edits are removed from the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy we need going forward is the preservation and access copies. 
 
 ### Sending a Draft
 
@@ -87,6 +90,7 @@ Use the access copy in the access copies folder in Hub. The .mp3 files generated
 Add the metadata (e.g., biog and scope note, etc.) to the record in Collective Access. Add the media to the record. Then, add the authenticated transcript txt file on the edit object screen in Collective Access. Once that is saved, add the split vtt file to the media full-record view in the upload caption space. There might be a file already in that field, so remove this and save before attempting to upload the authenticated split vtt. 
 
 For SSOH and TPGA interviews, these are uploaded to YouTube for access by default unless it is a restricted interview. As long as there were no edits during the transcript authentication process to remove sensitive content, the original unlisted version can be made public after ensuring the metadata fields are correct, comments are turned off, and the video is linked to the correct playlist. Review the metadata from another public YouTube video in the collection as needed. Upload the authenticated split vtt file as the subtitles/caption file in YouTube and make the video public. Add the YouTube link to Airtable. 
+
 
 _NOTE: if the OH Audiovisual Technician is to create records in Collective Access, contact Mary Miller, KC, or Thomas May for training._
 
