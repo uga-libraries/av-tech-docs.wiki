@@ -20,7 +20,7 @@
    * [Workflow End-to-End](Workflow-End%E2%80%90to%E2%80%90End)
    * [Editing Interviews](editing-oral-history-interviews)
       * [Polyphonic WAV Files](polyphonic-wav-files)
-      * [Audio Cleanup in Audition](Audio-Cleanup-in-Audition:-Hard-Limiter,-Amplify,-&-Noise-Reduction)
+      * [Audio Cleanup in Audition](audio-cleanup-in-audition-hard-limiter-amplify--noise-reduction)
 ### [Pulling](Pulling)
 ### Remediation
 *  [Baking Tapes](baking-tapes)
