@@ -14,14 +14,14 @@ Be sure to eject the external device before disconnecting it or removing the SD 
 
 ## Create Draft
 
-### Creating a Draft
+### Creating and Send a Draft
 
 Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the OH GitHub editing guide to normalize audio and trim as needed. 
 
 #### Destructive Content Edits
 Some information we will need to remove per request or as a measure to protect information. This includes full birthdates, FERPA content, etc. These edits are removed from the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy needed going forward is the preservation and access copies. 
 
-### Sending a Draft
+#### Sending a Draft
 
 Use Adobe Premiere Pro for creating drafts of video files, and use Adobe Audition for creating drafts of audio files. Follow the file specifications in GitHub for Oral History files. Be sure to make any edits initially requested by the interviewer. Export an .mp4 draft for video, or an .mp3 file for audio, and save to the appropriate draft folder. This is not yet an access copy, so do not put the file in the access copy folder, maintain draft files in the draft folder. Name the file appropriately with the object identifier and appending "restricted" as needed.
 
