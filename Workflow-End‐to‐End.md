@@ -16,7 +16,7 @@ Be sure to eject the external device before disconnecting it or removing the SD 
 
 ### Create and Send a Draft
 
-Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the OH GitHub editing guide to normalize audio and trim as needed. 
+Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the [OH GitHub editing guide](https://github.com/uga-libraries/av-tech-docs/wiki/editing-oral-history-interviews) to normalize audio and trim as needed. Use the [Audio Cleanup](https://github.com/uga-libraries/av-tech-docs/wiki/Audio-Cleanup-in-Audition:-Hard-Limiter,-Amplify,-&-Noise-Reduction) processing guide as needed.
 
 ### Destructive Content Edits
 Some information we will need to remove per request or as a measure to protect information. This includes full birthdates, FERPA content, etc. These edits are removed from the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy needed going forward is the preservation and access copies. 
@@ -56,6 +56,8 @@ Follow the Whisper instructions to export the json from Whisper, process the jso
 ## Create Aviary Record & Assign
 
 ### Add the media to Aviary
+
+Reference the transcript process: [Upload in Aviary](https://github.com/uga-libraries/av-tech-docs/wiki/oral-history-transcription#quick-pass-in-aviary)
 
 For video, we can use an unlisted YouTube link from the Russell YouTube account to link media as host, video and copy/paste the link for the unlisted YouTube media. This will allow the media to play alongside while someone is authenticating the transcript.
 
