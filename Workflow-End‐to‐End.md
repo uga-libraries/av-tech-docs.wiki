@@ -1,6 +1,7 @@
 ## Ingest
 
 ### Folder and File Structure
+[Reference the File Location Guide](https://github.com/uga-libraries/av-tech-docs/wiki/oral-history-file-locations)
 
 In DPHub, the oral history folder structure follows two key different eras of management. Until the fall of 2025, Russell Library managed their working folders in DPHub for the Oral History program and interviews. Some of these folders and files were migrated from various digital locations prior to the deployment of DPHub. 
 
@@ -37,6 +38,8 @@ Once the draft is approved by the narrator, or the review window has passed, pro
 
 ### Creating an Access Copy
 
+[Follow the File Specification Guide](https://github.com/uga-libraries/av-tech-docs/wiki/Oral-History-File-Specifications)
+
 Access copies are saved at the top-level access folder with the exception of restricted copies, which are saved in the Access Copies Restricted folder. Create an access copy of the approved draft by running the .mp4 proxy script on the final video draft. Be sure the script is configured to output the access copy in the 3-Access_Copies directory. For video, also export an .mp3 file from the draft Adobe Premiere Pro project file and save it to the access copy folder.
 
 For audio interviews, export an .mp3 from the original project file to the appropriate access copy folder. 
@@ -69,7 +72,7 @@ Both the YouTube and Kaltura media should not be made public even when the trans
 
 ### Authenticate Transcripts
 
-Brown Media manages the authentication of new interviews. Follow the BMA OH Transcription Process Guidance. 
+Brown Media manages the authentication of new interviews. Follow the [BMA OH Transcription Process Guidance](https://github.com/uga-libraries/av-tech-docs/wiki/oral-history-transcription). 
 
 ### Create Biog & Scope Note
 
