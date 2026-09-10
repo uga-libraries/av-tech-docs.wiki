@@ -18,7 +18,8 @@
 ### Processing
 *  [Oral History](oral-history-processing)
    * [Editing Interviews](editing-oral-history-interviews)
-   * [Polyphonic WAV Files](https://github.com/uga-libraries/av-tech-docs/wiki/Polyphonic-WAV-Files)
+      * [Polyphonic WAV Files](https://github.com/uga-libraries/av-tech-docs/wiki/Polyphonic-WAV-Files)
+      * [Audio Cleanup in Audition](https://github.com/uga-libraries/av-tech-docs/wiki/Audio-Cleanup-in-Audition:-Hard-Limiter,-Amplify,-&-Noise-Reduction)
 ### [Pulling](Pulling)
 ### Remediation
 *  [Baking Tapes](baking-tapes)
