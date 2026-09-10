@@ -20,7 +20,7 @@ Be sure to eject the external device before disconnecting it or removing the SD 
 Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the [OH GitHub Editing Guide](https://github.com/uga-libraries/av-tech-docs/wiki/editing-oral-history-interviews) to normalize audio and trim as needed. Use the [Audio Cleanup](https://github.com/uga-libraries/av-tech-docs/wiki/Audio-Cleanup-in-Audition:-Hard-Limiter,-Amplify,-&-Noise-Reduction) processing guide as needed.
 
 ### Destructive Content Edits
-Some information we will need to remove per request or as a measure to protect information. This includes full birthdates, FERPA content, etc. These edits are removed from the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy needed going forward is the preservation and access copies. 
+Some information we will need to remove per request or as a measure to protect information. Since we can't easily make destructive edits on the original accession files, we needed to determine how to handle removal of content that is sensitive for any given reason. This includes full birthdates, FERPA content, requested content to be removed, etc. These edits are removed for the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy needed going forward is the preservation and access copies. 
 
 ### Sending a Draft
 
