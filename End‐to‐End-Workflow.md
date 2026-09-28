@@ -99,7 +99,10 @@ For SSOH and TPGA interviews, these are uploaded to YouTube for access by defaul
 
 _NOTE: if the OH Audiovisual Technician is to create records in Collective Access, contact Mary Miller, KC, or Thomas May for training._
 
+## Create Preservation Copy
 
+### Create Preservation Copy
 
+The final version of the draft should be used to create the preservation copy; we do not keep content that was requested to be removed. Follow the preservation [file specifications](https://github.com/uga-libraries/av-tech-docs/wiki/Oral-History-File-Specifications) to create the preservation copy and place the preservation copy in the preservation folder on DPHub.
 
 
