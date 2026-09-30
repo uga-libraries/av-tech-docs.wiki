@@ -21,6 +21,8 @@ Create a draft folder with the same nomenclature as the accession folder. Take a
 
 When creating video drafts in Adobe Premiere Pro, it is ideal to create Adobe mp4 'proxies' to edit, which should be saved in the same folder as the draft project file. These proxies are not the same as an access copy and allow for proxy editing in Adobe, which allows for faster editing. This is usually the first thing I do after importing the AVCHD files into the Adobe Premiere Pro project--create the Adobe proxies. Then, you can toggle the proxy editing button on and off as needed. When not using proxies, the computer may run too slowly to edit. 
 
+There may be content that the AV OH Tech identifies as a potential risk to release publicly. This information should be flagged to the OH Program Head or to the Director of Russell, depending on who is responsible for the interview.
+
 ### Destructive Content Edits
 Some information we will need to remove per request or as a measure to protect information. Since we can't easily make destructive edits on the original accession files, we needed to determine how to handle removal of content that is sensitive for any given reason. This includes full birthdates, FERPA content, requested content to be removed, etc. These edits are removed for the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy needed going forward is the preservation and access copies. 
 
