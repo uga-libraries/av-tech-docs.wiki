@@ -1,5 +1,7 @@
 During [tape inspection](inspecting-tapes), if you've determined that a tape is sticky, you'll probably need to bake it (so long as it isn't moldy). This is a fairly straightforward process using the scientific oven that lives in the conservation lab on the 2nd floor. Baking a tape warms up the binder enough that the tape will typically not have the shedding and traction issues anymore when it's fresh out of the oven (but the effects can wear off as it cools, so transferring immediately is important).
 
+Note: **Never** bake an acetate 1/4" tape. This will ruin it. Often these will be sort of flaky and brittle if they're problematic, in which case, you just have to get the best transfer you can. You can identify these tapes by packaging or by seeing if a light shines through it when it's in a pack (if so, don't bake).
+
 1. Dismantle the tape. You want just the tape on its hubs for baking, so it needs to be removed from the cassette if it was in one.
    * [This segment of this video99 video](https://youtu.be/L6UkJ6rxfvU?si=nir8WA6gnF2fs7pv&t=98) shows how to dismantle a U-matic tape.
 2. Label one hub with which side of the tape it is (if the tape is on hubs, as opposed to something like 1/4" audio which will just be on one reel) and the last four digits of the item barcode. Write this in permanent marker.
