@@ -34,5 +34,7 @@ These are the only fields required. Save the metadata. Now, if you open the Tran
 * Replace the speaker placeholder fields with the actual interviewer and interviewee last names. The first time any speaker is listed, use their full name.
 * Check for any glaring issues with a quick scan through the text.
 
-## Full Pass and Authentication by Oral History Unit
-From here, we will pass the transcript off to the Oral History Unit, and they will do a full listen and correct all text in the transcript. Once they have completed their work, we will have an authenticated transcript that we can attach to our CollectiveAccess record and preserve along with the media (a close copy in the Digital Hub and a preservation copy written to the metadata AIP when it's created down the road).
+## Authentication
+Next, the transcript will be authenticated in full by a human. For us, this is often a student assistant for incoming oral history interviews. The Oral History Coordinator also manages a team of student that work on transcripts in the backlog.
+
+Authentication is the process of ensuring the transcript matches what is actually spoken as you hear it. We have an in-house style guide and a brief document of tips to guide this process.
