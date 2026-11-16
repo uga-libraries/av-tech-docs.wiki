@@ -48,7 +48,7 @@
 * **Audio sampling rate:** 48,000 Hz  
 * **Audio codec:** PCM/WAV  
 * **Audio channels:** Same as preservation master  
-* **Color space:** 4:2:2
+* **Color space:** 4:4:4
 
 ---
 
