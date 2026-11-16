@@ -4,6 +4,7 @@
 ## 🤹 Tasks
 ### [Digitization](digitization)
 *  [Digitizing audio](Digitizing-audio)
+   * [DAT](dat-digitization)
 *  [Digitizing film](Digitizing-film)
 *  [Digitizing video](Digitizing-video)
 *  [Disc Capture](disc-capture)
