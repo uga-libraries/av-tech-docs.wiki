@@ -1,112 +1,80 @@
-## Ingest
+## Intake & Record Creation
+Interviews typically arrive on SD/microSD cards (from Zoom audio recorders or video cameras) along with a physical folder. This folder should contain the interviewee release form, interviewer agreement form, and any sticky notes noting required edits.
 
-### Folder and File Structure
+1. **Airtable Record:** The OH AV Technician (or project lead) creates the record. Ensure the restriction status is logged immediately. Input the interviewee name, location, date, and interviewer name. *(Adding the interviewer allows Airtable to auto-generate the title).*
+2. **Priority:** Records default to `Normal` (processed chronologically). Project coordinators can flag them as `Expedited` to move them to the front of the queue.
+
+## Ingest
 [Reference the File Location Guide](https://github.com/uga-libraries/av-tech-docs/wiki/oral-history-file-locations)
 
-In DPHub, the oral history folder structure follows two key different eras of management. Until the fall of 2025, Russell Library managed their working folders in DPHub for the Oral History program and interviews. Some of these folders and files were migrated from various digital locations prior to the deployment of DPHub. 
+Use rsync to ingest all raw audio and video files directly from the external storage device to the Digital Hub `russell` share: `/OHM/BMA-OHP/1-Accessions/`. 
+*   Organize by the Russell ID. 
+*   **Restricted:** If restricted, place inside the restricted accession directory and append the word "restricted" to the folder and all files. 
 
-Create an accession folder in the top-level 1-Accessions directory if the interview is not restricted. If the interview is restricted, create the accession folder in the restricted accession directory. Be sure to append the word "restricted" to the end of the folder name and subsequent ancillary file names for all restricted interviews. It is critical to indicate the restricted status on all folders and files related to the restricted interview.
+*Be sure to eject the external device before disconnecting it or removing the SD card.*
 
-### Transfer
+## Create Draft & Delivery
 
-Use rsync to ingest video files to the Brown Media accession folder located in Hub from the external storage device. Copy over audio files to this same folder. 
+### Create Draft
+Create a draft folder within `2-Drafts/`. Follow the [Editing Guide](https://github.com/uga-libraries/av-tech-docs/wiki/editing-oral-history-interviews) to trim, apply the hard limiter/normalization, and strip out destructive edits (FERPA content, full birthdates, requested cuts). 
 
-Be sure to eject the external device before disconnecting it or removing the SD card. 
+*   **Video:** Create a Premiere Pro project in the draft folder. (Creating Adobe proxy files is highly recommended for speed).
+*   **Audio:** Create an Audition multitrack session in the draft folder.
 
-## Create Draft
+Export an `.mp4` draft for video, or a mono `.mp3` for audio. Save it to the draft folder (do not place it in `3-Access_Copies` yet).
 
-### Create and Send a Draft
+### Send Draft (7-Day Review)
+1. Upload the `.mp3` or `.mp4` draft to the departmental Google Drive in a folder named with the interview's **Display ID**.
+2. Set permissions to **"Anyone with the link"**.
+3. Paste the URL into the **Drive Link** field in Airtable.
+4. In the OH AV Technician interface, review the auto-generated **Draft Delivery Email**. Click to send. This emails the interviewee and CCs the internal project coordinator.
+5. **Approval:** The interviewee has **7 days** to review. If no response is received, it is considered approved. If they request edits, incorporate them and resend. *Note: If edits impact the historical record, loop in the OH Coordinator/Russell Director for diplomatic negotiation.*
 
-Create a draft folder with the same nomenclature as the accession folder. Take added measure to ensure restricted interview folders and files, appended with "restricted", are contained within the restricted folder within the 2-Drafts folder. Follow the [OH GitHub Editing Guide](https://github.com/uga-libraries/av-tech-docs/wiki/editing-oral-history-interviews) to normalize audio and trim as needed. Use the [Audio Cleanup](https://github.com/uga-libraries/av-tech-docs/wiki/Audio-Cleanup-in-Audition:-Hard-Limiter,-Amplify,-&-Noise-Reduction) processing guide as needed.
+## Final Files & Transcription
 
-When creating video drafts in Adobe Premiere Pro, it is ideal to create Adobe mp4 'proxies' to edit, which should be saved in the same folder as the draft project file. These proxies are not the same as an access copy and allow for proxy editing in Adobe, which allows for faster editing. This is usually the first thing I do after importing the AVCHD files into the Adobe Premiere Pro project--create the Adobe proxies. Then, you can toggle the proxy editing button on and off as needed. When not using proxies, the computer may run too slowly to edit. 
-
-There may be content that the AV OH Tech identifies as a potential risk to release publicly. This information should be flagged to the OH Program Head or to the Director of Russell, depending on who is responsible for the interview.
-
-### Destructive Content Edits
-Some information we will need to remove per request or as a measure to protect information. Since we can't easily make destructive edits on the original accession files, we needed to determine how to handle removal of content that is sensitive for any given reason. This includes full birthdates, FERPA content, requested content to be removed, etc. These edits are removed for the access copy and the preservation copies. Once the media has been placed in ARCHive, and we have the preservation copies on DPHub, the accession and draft folders can be deleted. The copy needed going forward is the preservation and access copies. 
-
-### Sending a Draft
-
-Use Adobe Premiere Pro for creating drafts of video files, and use Adobe Audition for creating drafts of audio files. Follow the file specifications in GitHub for Oral History files. Be sure to make any edits initially requested by the interviewer. Export an .mp4 draft for video, or an .mp3 file for audio, and save to the appropriate draft folder. This is not yet an access copy, so do not put the file in the access copy folder, maintain draft files in the draft folder. Name the file appropriately with the object identifier and appending "restricted" as needed.
-
-Be sure that all sensitive information is not included in the draft (e.g., full birthdates, FERPA restricted information, etc.).
-
-Once a draft is created, this generally is reviewed by the narrator by sending an email with a temporary Google Drive link to the narrator. 
-
-If the narrator requests edits, incorporate these edits and generate a new draft for narrator review by overwriting the original draft. All edits should be noted in Airtable for the record. 
-
-Once the draft is approved by the narrator, or the review window has passed, proceed to create an access copy of the interview.
-
-## Create Access Copy 
-
-### Creating an Access Copy
-
-[Follow the File Specification Guide](https://github.com/uga-libraries/av-tech-docs/wiki/Oral-History-File-Specifications)
-
-Access copies are saved at the top-level access folder with the exception of restricted copies, which are saved in the Access Copies Restricted folder. Create an access copy of the approved draft by running the .mp4 proxy script on the final video draft. Be sure the script is configured to output the access copy in the 3-Access_Copies directory. For video, also export an .mp3 file from the draft Adobe Premiere Pro project file and save it to the access copy folder.
-
-For audio interviews, export an .mp3 from the original project file to the appropriate access copy folder. 
-
-For both video and audio, be sure to follow the Oral History File Specifications listed in GitHub. 
-
-## Generating Whisper Transcript
+Once the draft is approved, export the final **Access Copy** (to `3-Access_Copies/`) and **Preservation Copy** (to `6-Preservation/`). Reference the [File Specifications Guide](https://github.com/uga-libraries/av-tech-docs/wiki/Oral-History-File-Specifications).
 
 ### Creating Whisper Transcript
+1. Take the mono access `.mp3` (even for video, use an `.mp3`) and upload to the UGA Whisper instance. Leave "Diarization - Speakers" blank.
+2. Download the resulting `.json` file.
+3. Run the local Python script to clean the `.json` into a working `.txt` file.
 
-For video, use the access copy .mp3 file and upload this to the UGA Whisper. Follow the Whisper guidelines in GitHub. 
+### Add to Aviary & Assign
+1. Create a new OHMS record in Aviary. 
+2. Upload the cleaned Whisper `.txt`.
+3. Upload an unlisted copy of the media to **YouTube** (for video) or **Kaltura** (for audio). Paste the standard URL into Aviary (do not use embed codes).
+4. Assign the transcript in Airtable using the **Person Assigned to Transcript** field (typically a Student Assistant).
 
-For audio, use the access copy and upload to the UGA Whisper. 
-
-Follow the Whisper instructions to export the json from Whisper, process the json, and add the record to Aviary.
-
-## Create Aviary Record & Assign
-
-### Add the media to Aviary
-
-Reference the transcript process: [Upload in Aviary](https://github.com/uga-libraries/av-tech-docs/wiki/oral-history-transcription#quick-pass-in-aviary)
-
-For video, we can use an unlisted YouTube link from the Russell YouTube account to link media as host, video and copy/paste the link for the unlisted YouTube media. This will allow the media to play alongside while someone is authenticating the transcript.
-
-For audio, we can use an unlisted Kaltura link from the Russell Kaltura account to link media to play while authenticating a transcript. 
-
-Both the YouTube and Kaltura media should not be made public even when the transcript authentication is complete. Once the transcript is complete and downloaded, the unlisted media on Kaltura and YouTube can be deleted. The exception to this is for media in the SSOH and TPGA oral history interviews. Only the SSOH and TPGA interviews are published on YouTube _in addition_ to publication on Collective Access.
-
-## Authenticate Transcript & Create Biog & Scope Note
-
-### Authenticate Transcripts
-
-Brown Media manages the authentication of new interviews. Follow the [BMA OH Transcription Process Guidance](https://github.com/uga-libraries/av-tech-docs/wiki/oral-history-transcription). 
-
-### Create Biog & Scope Note
-
-Use the context from the authenticated transcript and/or recent knowledge of running through the authentication process to create both a biographical note about the narrator and a scope note about what is discussed in the interview. The scope note is treated as a blend of a traditional abstract and space to place keywords for findability.
-
-## Process Authenticated Transcripts
+### Authenticate & Create Notes
+The assigned student authenticates the transcript in Aviary, correcting text and adding speaker names. Using their knowledge from close-listening, they will draft a **Biographical Note** and a **Scope Note**. The Scope Note functions as an abstract and keyword repository.
 
 ### Process Authenticated Transcripts
+Once authenticated, the OH AV Technician downloads the `.txt`, `.vtt`, and `.srt` files from Aviary. 
+1. Append `_auth` to the filenames.
+2. Move them to the `4-Transcripts/` folder on Hub.
+3. For video, run the VTT splitter script: `python3 OH_split_vtt_2lines.py <file.vtt> <file_split.vtt>`
 
-Once transcripts are authenticated, for video files, export the srt, vtt, and txt files from Aviary to your local computer. For audio files, export the txt files from Aviary to you local computer. Rename these files accordingly, and append "_auth", indicating the files are the authenticated versions.
+## Create Access Records (CollectiveAccess)
+The **Metadata Archivist** (or trained Technician) creates two linked records in CollectiveAccess:
+*   **Digital Object Record:** Represents the file.
+*   **Work Record:** Represents the intellectual content.
 
-Move (mv) these files to the transcript folder on hub and run the vtt splitter script on the vtt files for video. Be sure the output directory is set to the transcript folder on Hub. Run the vet splitter script (rename the new file with _split as noted: python3 <script> <file.vtt><file_split.vtt>
+**Airtable & CA Integration:**
+1. Ensure the Biographical Note, Scope Note, Whisper transcript, and Authenticated transcript are all attached to the Airtable record.
+2. In CollectiveAccess, paste the Biographical Note on top, add a line break, and paste the Scope Note below it into the **Description** field of the **Work Record**.
+3. Upload the Access Copy media to the Digital Object Record (use bulk upload for large videos). 
+4. Attach the `.txt` transcript to the object, and upload the `_split.vtt` as the closed caption file. *(For SSOH/TPGA, also upload the split VTT to the public YouTube video).*
 
-## Upload Access Copy
+## Preservation (ARCHive)
 
-### Upload Access Copy
+This phase is typically handled by the Audiovisual Systems Archivist.
 
-Use the access copy in the access copies folder in Hub. The .mp3 files generated from the video files are only used for Whisper and not uploaded for public access. Video files follow the bulk upload to Collective Access procedure as they are too large to upload otherwise. 
-
-Add the metadata (e.g., biog and scope note, etc.) to the record in Collective Access. Add the media to the record. Then, add the authenticated transcript txt file on the edit object screen in Collective Access. Once that is saved, add the split vtt file to the media full-record view in the upload caption space. There might be a file already in that field, so remove this and save before attempting to upload the authenticated split vtt. 
-
-For SSOH and TPGA interviews, these are uploaded to YouTube for access by default unless it is a restricted interview. As long as there were no edits during the transcript authentication process to remove sensitive content, the original unlisted version can be made public after ensuring the metadata fields are correct, comments are turned off, and the video is linked to the correct playlist. Review the metadata from another public YouTube video in the collection as needed. Upload the authenticated split vtt file as the subtitles/caption file in YouTube and make the video public. Add the YouTube link to Airtable. 
-
-
-_NOTE: if the OH Audiovisual Technician is to create records in Collective Access, contact Mary Miller, KC, or Thomas May for training._
-
-## Create Preservation Copy
-
-### Create Preservation Copy
-
-The final version of the draft should be used to create the preservation copy; we do not keep content that was requested to be removed. Follow the preservation [file specifications](https://github.com/uga-libraries/av-tech-docs/wiki/Oral-History-File-Specifications) to create the preservation copy and place the preservation copy in the preservation folder on DPHub.
-
-
+1. **Mezzanine Checksum:** Verify the preservation `.wav` or `.mov` is in `6-Preservation/` on Hub. Run the `md5-maker.py` script on the folder to generate `.md5` checksum sidecars.
+2. **Arrange AIP:** We package Oral History media and metadata into separate Archival Information Packages (AIPs) to match historical Russell conventions.
+    * Create a top-level folder.
+    * Create individual AIP folders named by Display ID with suffixes (e.g., `RBRL425TPGA-015_media` and `RBRL425TPGA-015_metadata`).
+    * Generate a `metadata.csv` at the root with columns: `department` (russell), `collection` (e.g., RBRL425), `folder` (exact folder name), `APE_ID` (full ID), `title` (e.g., RBRL425TPGA-015_smith_media), and `version` (usually 1).
+3. **Tar & Ingest:** Run the `av_ape` script (`python3 [path_to_script] [path_to_top_level_folder]`). This generates tarred files. Rsync these tarred files to the ARCHive ingest server and set up the ARCHive job pointing to the manifest.
+4. **Cleanup:** 
+    * If the interview was ingested to Hub >1 month ago, clear the physical SD card.
+    * **CRITICAL:** Delete all working files for this interview from `1-Accessions/` and `2-Drafts/`. Because these folders may contain unedited FERPA/sensitive content that was destructively removed from the final assets, they must be securely deleted. Retain only `3-Access_Copies/`, `4-Transcripts/`, and `6-Preservation/`.
